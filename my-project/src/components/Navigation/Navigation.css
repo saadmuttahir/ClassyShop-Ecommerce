@@ -1,0 +1,49 @@
+nav ul button{
+    text-transform: capitalize!important;
+}
+
+
+.category-panel button {
+    text-transform: capitalize !important;
+}
+
+/* SUBMENU   */
+.nav li .subMenu {
+    visibility: hidden;
+    z-index: 1000;
+}
+
+.nav li .subMenu button{
+    font-weight: 400 !important;
+}
+      
+.nav li:hover .subMenu {
+    opacity: 1 !important;
+    visibility: inherit;
+    top: 100%;
+}
+
+.nav li .subMenu li:hover button {
+color: #ff5252 !important; 
+}
+
+/* SUBMENU - SUBMENU */
+
+.nav li .subMenu li .subMenu {
+    top: 0% !important;
+    left: 120% !important;
+    opacity: 0% !important;
+}
+
+.nav li .subMenu li:hover .subMenu{
+    opacity: 1 !important;
+    left: 100% !important;
+}
+
+.nav li .subMenu li .subMenu button{
+    color: rgba(0,0,0,0.8) !important;
+}
+
+.nav li .subMenu li .subMenu button:hover {
+    color: #ff5252 !important;
+}

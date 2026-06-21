@@ -1,0 +1,8 @@
+.searchBox input ::placeholder{
+    color: #4e4e4e !important;
+    font-size: 14px;
+}
+
+.MuiBadge-badge{
+    background-color: #FF5252 !important;
+}

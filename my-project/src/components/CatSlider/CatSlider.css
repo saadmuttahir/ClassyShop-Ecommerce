@@ -1,0 +1,38 @@
+.HomeCatSlider{
+    overflow: inherit !important;
+  }
+
+.HomeCatSlider .swiper-button-prev {
+  width: 30px !important;
+  height: 30px !important;
+  min-width: 30px !important;
+}
+.HomeCatSlider .swiper-button-prev:after{
+  font-size: 10px !important;
+  left: -10 !important;
+
+}
+.HomeCatSlider .swiper-button-next {
+  width: 30px !important;
+  height: 30px !important;
+  min-width: 30px !important;
+
+}
+.HomeCatSlider .swiper-button-next:after{
+  font-size: 10px !important;
+}
+.HomeCatSlider .item{
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+
+/* Hover  */
+
+.HomeCatSlider .swiper-button-prev:hover, .HomeCatSlider .swiper-button-next:hover {
+  background-color: #FF5252 !important;
+  color: #fff !important;
+}
+
+.HomeCatSlider .item:hover img{
+  transform: scale(1.1);
+}
