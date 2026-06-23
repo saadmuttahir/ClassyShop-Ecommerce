@@ -65,7 +65,7 @@ overflow-x: hidden;
 
 
   /* Small btn ads */
-  .smlBtn .swiper-button-prev , .smlBtn .swiper-button-next {
+  .smlBtn .swiper-button-prev ,.smlBtn .swiper-button-next {
     width: 30px !important;
     height: 30px !important;
     min-width: 30px !important;
@@ -81,3 +81,29 @@ overflow-x: hidden;
     background-color: #FF5252 !important;
     color: #fff !important;
   }
+
+/* Popular Products Tabbar Right */
+.MuiTabs-indicator {
+  background-color: #FF5252 !important;
+}
+.MuiTab-textColorPrimary.Mui-selected {
+  color: #FF5252 !important;
+}
+
+.ProductSlider .swiper-wrapper{
+  padding: 15px ;
+
+}
+
+/* Product Item Css */
+
+.productItem .title{
+    line-height:20px;
+}
+.productItem .actions button:hover svg{
+    color: #fff !important;
+}
+
+.productItem .actions button svg{
+  pointer-events: none !important;
+}
